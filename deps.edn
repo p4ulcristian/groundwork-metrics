@@ -9,7 +9,7 @@
   ;; the route's bearer token, a secret that prints as its name
   io.github.p4ulcristian/groundwork-settings    {:git/tag "v0.1.4" :git/sha "f235cc4"}
   ;; the settings, options and declarations, checked before anything counts
-  metosin/malli                 {:mvn/version "0.20.3"}}
+  metosin/malli                 {:mvn/version "0.20.4"}}
 
  :aliases
  {;; the tests:  clojure -X:test
